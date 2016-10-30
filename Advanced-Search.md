@@ -1,7 +1,7 @@
 **Wat we gedaan hebben:**
 
 We hebben er voor gekozen om gebruik te maken van de query_string in Elasticsearch.
-In deze queries kunnen alle operators gebruikt worden die in [deze](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html) link wordt beschreven
+In deze queries kunnen alle operators gebruikt worden die [hier](https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html) wordt beschreven
 
 Verder kan de gebruiker ervoor kiezen om op bepaalde jaren te zoeken door in de dropdown lijst een jaar te selecteren en kan de gebruiker ervoor kiezen om alleen in de titel, body of allebei te zoeken met behulp van vinkjes. Dit hebben we gedaan omdat de gebruiker zoveel mogelijk vrijheid moet hebben om zijn/haar zoekopdracht te specificeren.
 
