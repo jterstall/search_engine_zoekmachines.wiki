@@ -26,3 +26,5 @@ query= {
                 },
 }
 ```
+
+Hierbij filtert hij de query met het gekozen jaartal van de gebruiker. De resultaten bestaan daardoor alleen maar uit hits met het gekozen jaartal. Meerdere facets waren niet mogelijk met de data die wij hadden opgeslagen in json. De kwaliteit van deze faceted search is optimaal, omdat hij altijd op het goeie jaartal zoekt. Er verbeter punt kan zijn dat je op meerdere jaartallen te gelijk kan zoeken.
